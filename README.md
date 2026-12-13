@@ -14,7 +14,7 @@ Instead of rendering an overwhelming full-graph hairball, **Graph Knowledge RAG*
 
 Watch the 4:3 Ligne-Claire architecture walkthrough ([explainer_demo.mp4](explainer_demo.mp4)):
 
-<video src="explainer_demo.mp4" controls width="100%"></video>
+<p align="center"><a href="explainer_demo.mp4"><img src="explainer_preview.gif" alt="Watch 4:3 Architecture Explainer (click for full MP4 with audio)" width="85%" /></a></p>
 
 ---
 
@@ -84,4 +84,5 @@ npm run dev
 | [`knowledge_schema.md`](knowledge_schema.md) | Node object schema, Markdown ingestion rules, and sample hierarchy |
 | [`benchmark_summary.json`](benchmark_summary.json) | Real observed node, domain, depth, and clutter-reduction metrics |
 | [`explainer_demo.mp4`](explainer_demo.mp4) | 4:3 (`1280×960` @ 30 fps) Ligne-Claire architecture explainer video |
+| [`explainer_preview.gif`](explainer_preview.gif) | Animated 4:3 (`640×480`) README preview of the architecture explainer |
 | [`LICENSE`](LICENSE) | MIT License |
