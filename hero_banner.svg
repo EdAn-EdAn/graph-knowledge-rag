@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 420" width="100%" role="img" aria-label="Graph Knowledge RAG Hero Banner">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0A0D14"/>
+      <stop offset="100%" stop-color="#111827"/>
+    </linearGradient>
+    <radialGradient id="amberGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#F59E0B" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#F59E0B" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="cyanGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#06B6D4" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#06B6D4" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#FFFFFF" stroke-opacity="0.04" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <!-- Canvas -->
+  <rect width="1200" height="420" rx="20" fill="url(#bgGrad)"/>
+  <rect width="1200" height="420" rx="20" fill="url(#grid)"/>
+  <circle cx="880" cy="140" r="210" fill="url(#amberGlow)"/>
+  <circle cx="960" cy="300" r="180" fill="url(#cyanGlow)"/>
+  <rect x="1" y="1" width="1198" height="418" rx="19" fill="none" stroke="#FFFFFF" stroke-opacity="0.12" stroke-width="2"/>
+
+  <!-- Left Column: Title & Value Prop -->
+  <rect x="56" y="54" width="230" height="34" rx="17" fill="#F59E0B" fill-opacity="0.14" stroke="#F59E0B" stroke-opacity="0.45" stroke-width="1.5"/>
+  <circle cx="78" cy="71" r="5" fill="#F59E0B"/>
+  <text x="94" y="77" font-family="'SFMono-Regular', Consolas, monospace" font-size="16" font-weight="600" fill="#FCD34D">UNCLUTTERED SUBPAGE</text>
+
+  <text x="56" y="148" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="54" font-weight="800" fill="#F8FAFC" letter-spacing="-1">Graph Knowledge RAG</text>
+  <text x="56" y="192" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="22" fill="#CBD5E1">Navigate deep Markdown &amp; Google Drive knowledge trees</text>
+  <text x="56" y="222" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="22" fill="#CBD5E1">one focused radial subpage at a time.</text>
+
+  <!-- Metric Pills -->
+  <rect x="56" y="266" width="166" height="68" rx="12" fill="#1E293B" fill-opacity="0.7" stroke="#334155" stroke-width="1.5"/>
+  <text x="76" y="296" font-family="'SFMono-Regular', Consolas, monospace" font-size="24" font-weight="700" fill="#F8FAFC">19 Nodes</text>
+  <text x="76" y="320" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="16" fill="#94A3B8">Max Depth 5</text>
+
+  <rect x="238" y="266" width="176" height="68" rx="12" fill="#1E293B" fill-opacity="0.7" stroke="#334155" stroke-width="1.5"/>
+  <text x="258" y="296" font-family="'SFMono-Regular', Consolas, monospace" font-size="24" font-weight="700" fill="#06B6D4">3 Domains</text>
+  <text x="258" y="320" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="16" fill="#94A3B8">Radial Subpages</text>
+
+  <rect x="430" y="266" width="186" height="68" rx="12" fill="#1E293B" fill-opacity="0.7" stroke="#334155" stroke-width="1.5"/>
+  <text x="450" y="296" font-family="'SFMono-Regular', Consolas, monospace" font-size="24" font-weight="700" fill="#10B981">Ctrl + K</text>
+  <text x="450" y="320" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="16" fill="#94A3B8">Instant Search</text>
+
+  <!-- Right Column: Live Radial Subpage Preview -->
+  <rect x="664" y="42" width="480" height="336" rx="18" fill="#0F172A" fill-opacity="0.9" stroke="#FFFFFF" stroke-opacity="0.14" stroke-width="1.5"/>
+
+  <!-- Radial dashed edges -->
+  <line x1="904" y1="126" x2="758" y2="262" stroke="#06B6D4" stroke-width="2.5" stroke-dasharray="6 5"/>
+  <line x1="904" y1="126" x2="904" y2="262" stroke="#A855F7" stroke-width="2.5" stroke-dasharray="6 5"/>
+  <line x1="904" y1="126" x2="1050" y2="262" stroke="#10B981" stroke-width="2.5" stroke-dasharray="6 5"/>
+
+  <!-- Central Root Node -->
+  <rect x="822" y="74" width="164" height="66" rx="14" fill="#451A03" stroke="#F59E0B" stroke-width="2.5"/>
+  <text x="904" y="103" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="20" font-weight="700" fill="#FEF3C7">Knowledge</text>
+  <text x="904" y="126" text-anchor="middle" font-family="'SFMono-Regular', Consolas, monospace" font-size="15" fill="#FBBF24">Depth 1 • 3 subpages</text>
+
+  <!-- Child Card 1: English -->
+  <rect x="692" y="252" width="132" height="92" rx="12" fill="#083344" stroke="#06B6D4" stroke-width="2"/>
+  <text x="758" y="286" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="19" font-weight="700" fill="#ECFEFF">English</text>
+  <text x="758" y="312" text-anchor="middle" font-family="'SFMono-Regular', Consolas, monospace" font-size="15" fill="#67E8F9">7 nodes</text>
+
+  <!-- Child Card 2: Psychology -->
+  <rect x="838" y="252" width="132" height="92" rx="12" fill="#2E1065" stroke="#A855F7" stroke-width="2"/>
+  <text x="904" y="286" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="19" font-weight="700" fill="#FAF5FF">Psychology</text>
+  <text x="904" y="312" text-anchor="middle" font-family="'SFMono-Regular', Consolas, monospace" font-size="15" fill="#D8B4FE">7 nodes</text>
+
+  <!-- Child Card 3: Movies -->
+  <rect x="984" y="252" width="132" height="92" rx="12" fill="#022C22" stroke="#10B981" stroke-width="2"/>
+  <text x="1050" y="286" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="19" font-weight="700" fill="#ECFDF5">Movies</text>
+  <text x="1050" y="312" text-anchor="middle" font-family="'SFMono-Regular', Consolas, monospace" font-size="15" fill="#6EE7B7">4 nodes</text>
+</svg>
