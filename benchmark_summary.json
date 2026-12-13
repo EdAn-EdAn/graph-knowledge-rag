@@ -1,0 +1,42 @@
+{
+  "project": "graph-knowledge-rag",
+  "source_artifact": "src/data/nodes.json",
+  "graph_totals": {
+    "total_nodes": 19,
+    "total_edges": 18,
+    "branch_nodes": 9,
+    "terminal_leaf_nodes": 10,
+    "max_depth": 5
+  },
+  "domain_distribution": {
+    "knowledge": {
+      "nodes": 1,
+      "theme_hex": "#f59e0b"
+    },
+    "english": {
+      "nodes": 7,
+      "theme_hex": "#06b6d4"
+    },
+    "psychology": {
+      "nodes": 7,
+      "theme_hex": "#a855f7"
+    },
+    "movies": {
+      "nodes": 4,
+      "theme_hex": "#10b981"
+    }
+  },
+  "depth_distribution": {
+    "depth_1": 1,
+    "depth_2": 3,
+    "depth_3": 4,
+    "depth_4": 9,
+    "depth_5": 2
+  },
+  "uncluttered_view_metrics": {
+    "max_immediate_children_per_view": 3,
+    "avg_immediate_children_per_branch": 2.0,
+    "max_visible_nodes_per_screen": 4,
+    "viewport_clutter_reduction_pct": 78.9
+  }
+}
