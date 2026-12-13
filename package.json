@@ -1,0 +1,31 @@
+{
+  "name": "graph-knowledge-rag",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Uncluttered subpage knowledge graph navigator synced with Markdown and Google Drive.",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "parse": "node scripts/parse-knowledge.js",
+    "sync-drive": "node scripts/sync-google-drive.js",
+    "lint": "oxlint",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "googleapis": "^174.0.1",
+    "lucide-react": "^1.31.0",
+    "react": "^19.2.8",
+    "react-dom": "^19.2.8",
+    "react-router-dom": "^7.18.2"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "^4.3.3",
+    "@types/react": "^19.2.17",
+    "@types/react-dom": "^19.2.3",
+    "@vitejs/plugin-react": "^6.0.4",
+    "oxlint": "^1.75.0",
+    "tailwindcss": "^4.3.3",
+    "vite": "^8.2.0"
+  }
+}

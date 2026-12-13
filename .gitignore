@@ -1,0 +1,17 @@
+# Dependencies & build output
+node_modules/
+dist/
+dist-ssr/
+*.local
+
+# Secrets & environment
+.env
+.env.*
+drive-config.json
+.firebase/
+.firebaserc
+
+# Logs & OS
+*.log
+.DS_Store
+Thumbs.db
